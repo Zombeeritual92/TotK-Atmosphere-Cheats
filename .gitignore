@@ -1,0 +1,15 @@
+# OS / Editor
+Thumbs.db
+.DS_Store
+*.bak
+*.tmp
+*.log
+
+# Ghidra / Binary artifacts & dumps (keep local only)
+*.gpr
+*.rep/
+*.nso
+*.nsp
+*.xci
+output/
+mods/*/dumps/
