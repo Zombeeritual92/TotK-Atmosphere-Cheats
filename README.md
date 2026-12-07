@@ -11,7 +11,7 @@ Atmosphere cheat patches and reverse-engineering notes for **The Legend of Zelda
 | Mod | Description | Status | Folder |
 | --- | --- | --- | --- |
 | **Disable Near-Camera Player Fade** | Keeps Link visible when the third-person camera gets close, while preserving first-person hiding in Purah Pad Camera and Scope modes. | Confirmed working | [mods/no_character_fade](mods/no_character_fade/) |
-| **Diving Mobility** | Work-in-progress Ghidra dumps for skydive mobility (`DivingMobilityUp`). | Research / WIP | [mods/diving_mobility](mods/diving_mobility/) |
+| **Glide Suit Slower Descent** | Reduces Link's vertical descent rate while gliding (`0.5x`, `0.33x`, and `0.25x` presets). | Confirmed working | [mods/glide_suit](mods/glide_suit/) |
 
 ## Installation (Atmosphere / Emulators)
 

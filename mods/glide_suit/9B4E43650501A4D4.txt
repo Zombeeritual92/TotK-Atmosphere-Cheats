@@ -1,0 +1,10 @@
+[The Legend of Zelda Tears of the Kingdom v1.2.1 TID=0100F2C0115B6000 BID=9B4E43650501A4D4]
+
+[#58. Glide Suit Slower Descent (0.5x / 30.0)]
+040A0000 01D648A0 52A83E08
+
+[#58b. Glide Suit Slower Descent (0.33x / 20.0)]
+040A0000 01D648A0 52A83408
+
+[#59. Glide Suit Slower Descent (0.25x / 15.0)]
+040A0000 01D648A0 52A82E08

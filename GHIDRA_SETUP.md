@@ -1,4 +1,4 @@
-﻿# TotK v1.2.1 Ghidra & Cheat Patching Guide
+# TotK v1.2.1 Ghidra & Cheat Patching Guide
 
 - **Target Binary:** TotK v1.2.1 merged NSO (`exefs/main`, AArch64, Image Base `0x7100000000`)
 - **Build ID (BID):** `9B4E43650501A4D4`
